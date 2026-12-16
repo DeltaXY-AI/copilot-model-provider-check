@@ -92,13 +92,23 @@ You> What are the main compliance requirements?
 You> exit
 ```
 
-The referenced PDF is not included in this repository. Place it at:
+The sample PDF is included at:
+
+```text
+documents/emirates-policy/a10_01_financial_inclusion_policy.pdf
+```
+
+Copy it to the path expected by the script:
 
 ```text
 Emirates Policy files/a10_01_financial_inclusion_policy.pdf
 ```
 
 or update the file path in `benchmark.ts`.
+
+## Sample results
+
+`results/Benchmark_Copilot_vs_Expected.xlsx` contains the benchmark comparison results used during this exercise.
 
 ## Security
 
