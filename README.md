@@ -17,14 +17,14 @@ Examples using `model: "auto"` use existing Copilot authentication on the local 
 
 | File | Exercise | Run command |
 | --- | --- | --- |
-| `identify-copilot-model.ts` | Identify the model selected by Copilot and the request provider using local Copilot authentication. | `npx tsx identify-copilot-model.ts` |
-| `index.ts` | Send a basic prompt through Azure Anthropic BYOK and log the response metadata. | `npx tsx index.ts` |
-| `streaming.ts` | Print answer chunks as they arrive and inspect the final response metadata. | `npx tsx streaming.ts` |
-| `system-message.ts` | Add a system message to control the assistant's behavior. | `npx tsx system-message.ts` |
-| `weather-tool.ts` | Register a custom `get_weather` tool and let Copilot call it. | `npx tsx weather-tool.ts` |
-| `weather-assistant.ts` | Run an interactive weather assistant with streaming and a custom tool. Type `exit` to quit. | `npx tsx weather-assistant.ts` |
-| `azure-anthropic-test.ts` | Verify an Azure Anthropic BYOK connection and print the resolved model. | `npx tsx azure-anthropic-test.ts` |
-| `benchmark.ts` | Interactive document-analysis exercise using Azure Anthropic BYOK, a PDF attachment, and tool/reasoning event logging. | `npx tsx benchmark.ts` |
+| `exercises/identify-copilot-model.ts` | Identify the model selected by Copilot and the request provider using local Copilot authentication. | `npx tsx exercises/identify-copilot-model.ts` |
+| `exercises/index.ts` | Send a basic prompt through Azure Anthropic BYOK and log the response metadata. | `npx tsx exercises/index.ts` |
+| `exercises/streaming.ts` | Print answer chunks as they arrive and inspect the final response metadata. | `npx tsx exercises/streaming.ts` |
+| `exercises/system-message.ts` | Add a system message to control the assistant's behavior. | `npx tsx exercises/system-message.ts` |
+| `exercises/weather-tool.ts` | Register a custom `get_weather` tool and let Copilot call it. | `npx tsx exercises/weather-tool.ts` |
+| `exercises/weather-assistant.ts` | Run an interactive weather assistant with streaming and a custom tool. Type `exit` to quit. | `npx tsx exercises/weather-assistant.ts` |
+| `exercises/azure-anthropic-test.ts` | Verify an Azure Anthropic BYOK connection and print the resolved model. | `npx tsx exercises/azure-anthropic-test.ts` |
+| `benchmark.ts` | Interactive document-analysis benchmark using Azure Anthropic BYOK, a PDF attachment, and tool/reasoning event logging. | `npx tsx benchmark.ts` |
 | `server.ts` + `chat.html` | Run a local browser chat UI for document analysis. | `npx tsx server.ts` then open `http://localhost:4000` |
 
 ## Local Copilot model/provider check
@@ -32,7 +32,7 @@ Examples using `model: "auto"` use existing Copilot authentication on the local 
 Run:
 
 ```powershell
-npx tsx identify-copilot-model.ts
+npx tsx exercises/identify-copilot-model.ts
 ```
 
 Example output:
@@ -49,8 +49,8 @@ The model can differ by account entitlement, organization policy, availability, 
 
 These files require a `.env` file in the repository root:
 
-- `index.ts`
-- `azure-anthropic-test.ts`
+- `exercises/index.ts`
+- `exercises/azure-anthropic-test.ts`
 - `benchmark.ts`
 - `server.ts`
 
@@ -114,4 +114,4 @@ or update the file path in `benchmark.ts`.
 
 - `.env*` is ignored by Git.
 - Do not commit API keys, endpoint secrets, or source documents containing confidential information.
-- `weather-tool.ts` and `weather-assistant.ts` use `approveAll` for their local demo tool. Only use automatic approval for tools you trust.
+- `exercises/weather-tool.ts` and `exercises/weather-assistant.ts` use `approveAll` for their local demo tool. Only use automatic approval for tools you trust.
